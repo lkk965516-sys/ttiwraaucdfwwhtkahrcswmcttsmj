@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://f1vp6bb6tous"]
+
+[ext_resource type="Script" uid="uid://j4l8ke1fjexm" path="res://scripts/gameplay/enemies/cover.gd" id="1_ugtsq"]
+[ext_resource type="SpriteFrames" uid="uid://crrsg5fou10kn" path="res://assets/creatures/bocker/idle/idle.tres" id="2_31y8t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_idvi7"]
+size = Vector2(2, 2)
+
+[node name="Blocker" type="Node2D" unique_id=1901301887 node_paths=PackedStringArray("sprite", "area_2d") groups=["creatures"]]
+scale = Vector2(0.2, 0.2)
+script = ExtResource("1_ugtsq")
+sprite = NodePath("Area2D/AnimatedSprite2D")
+area_2d = NodePath("Area2D")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=768349675]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Area2D" unique_id=1760961254]
+sprite_frames = ExtResource("2_31y8t")
+animation = &"enter"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=650321751]
+shape = SubResource("RectangleShape2D_idvi7")

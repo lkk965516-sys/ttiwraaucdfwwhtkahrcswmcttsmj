@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c6ta40jhnmmnh"
+path="res://.godot/imported/Bombocat ass song.mp3-c3358725a3326e39a2c82fcb9f1bcc9d.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/Bombocat ass song.mp3"
+dest_files=["res://.godot/imported/Bombocat ass song.mp3-c3358725a3326e39a2c82fcb9f1bcc9d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

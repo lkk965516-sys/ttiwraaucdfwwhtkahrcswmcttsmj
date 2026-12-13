@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://vcr1nou7midh"
+path="res://.godot/imported/Menu song.wav-fc667282b62b08394520014e09698cc0.sample"
+
+[deps]
+
+source_file="res://assets/Mainmenu/Menu song.wav"
+dest_files=["res://.godot/imported/Menu song.wav-fc667282b62b08394520014e09698cc0.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

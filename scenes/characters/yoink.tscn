@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://ddca1my6fqyto"]
+
+[ext_resource type="Script" uid="uid://blfogkkvbysa1" path="res://scripts/gameplay/enemies/yoinker.gd" id="1_012tn"]
+[ext_resource type="Texture2D" uid="uid://da6c63xfcv4c6" path="res://assets/creatures/yoinker/aacfba9f-a99e-41e1-a2cc-381803f59d7e_removalai_preview.png" id="2_00brw"]
+[ext_resource type="Texture2D" uid="uid://crxvtpj5ovtdg" path="res://assets/creatures/yoinker/c04d562f-7b6d-4cea-a849-d76f00725e16_removalai_preview.png" id="3_ybb3a"]
+[ext_resource type="Texture2D" uid="uid://cscd152va3ybf" path="res://assets/creatures/yoinker/34683343-32c9-4ac3-895a-0112037e105b_removalai_preview.png" id="4_8q02l"]
+[ext_resource type="Texture2D" uid="uid://d3880tv7folo4" path="res://assets/creatures/yoinker/a7ede39e-228d-47cf-97c7-d897a0bd375c_removalai_preview.png" id="5_74lp4"]
+[ext_resource type="Texture2D" uid="uid://c7ew6dxii7hc8" path="res://assets/creatures/yoinker/fc622959-2c0a-46f7-b7fa-d7ec774e2ee8_removalai_preview.png" id="6_tndq5"]
+[ext_resource type="AudioStream" uid="uid://bsdvw30ohg2l7" path="res://assets/sfx/freesound_community-licking-hand-84746.mp3" id="7_ybb3a"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_idvi7"]
+radius = 202.70422
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_idvi7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_00brw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ybb3a")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_00brw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ybb3a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8q02l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_74lp4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_tndq5")
+}],
+"loop": 0,
+"name": &"eating",
+"speed": 5.0
+}]
+
+[node name="Yoink" type="Node2D" unique_id=71174467 node_paths=PackedStringArray("sprite", "sfx", "area_2d") groups=["creatures"]]
+script = ExtResource("1_012tn")
+sprite = NodePath("AnimatedSprite2D")
+sfx = NodePath("AudioStreamPlayer")
+area_2d = NodePath("Area2D")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1790251752]
+z_index = -99
+scale = Vector2(2, 2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=299975006]
+z_index = -99
+scale = Vector2(1.8, 1.8)
+shape = SubResource("CircleShape2D_idvi7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1935690369]
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_idvi7")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1941454616]
+stream = ExtResource("7_ybb3a")
+volume_db = -10.0
+bus = &"Sfx"

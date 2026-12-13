@@ -1,0 +1,432 @@
+[gd_scene format=3 uid="uid://d612o5v3mgg"]
+
+[ext_resource type="Texture2D" uid="uid://y77sxif7t0jr" path="res://assets/Office_assets/Background.png" id="1_hyk8p"]
+[ext_resource type="Texture2D" uid="uid://wbph0gu2xnsb" path="res://assets/Office_assets/Desk console (updated).png" id="3_1k3ck"]
+[ext_resource type="Texture2D" uid="uid://dxrng6tp8mn7r" path="res://assets/Office_assets/Light bulb.png" id="3_hujxm"]
+[ext_resource type="Texture2D" uid="uid://6w08wmlk0mnp" path="res://assets/Office_assets/Intercom making noise.png" id="5_6miv3"]
+[ext_resource type="Texture2D" uid="uid://c2vnjoervnno7" path="res://assets/Office_assets/Monitor left.png" id="6_a8run"]
+[ext_resource type="Texture2D" uid="uid://4vjiq6o7hhce" path="res://assets/Office_assets/Intercom.png" id="6_yisfj"]
+[ext_resource type="Texture2D" uid="uid://bva6kfn06wo2y" path="res://assets/Office_assets/Monitor right.png" id="7_ouso4"]
+[ext_resource type="PackedScene" uid="uid://btybw6wym4rco" path="res://scenes/objects/knob.tscn" id="8_b1x3f"]
+[ext_resource type="Script" uid="uid://ddjfmwjx78cu5" path="res://scripts/core/systems/camera.gd" id="8_yyfjg"]
+[ext_resource type="Texture2D" uid="uid://dfrlby1bq6fms" path="res://assets/Office_assets/Analog alarm clock.png" id="9_5nwjq"]
+[ext_resource type="Texture2D" uid="uid://yqtpi3tyxhdo" path="res://assets/Office_assets/Coffee.png" id="9_6g32y"]
+[ext_resource type="Texture2D" uid="uid://bkgrdfjrkpbap" path="res://assets/Interactives/Dial green.png" id="9_a8run"]
+[ext_resource type="Texture2D" uid="uid://6a8yqwle45nw" path="res://assets/Office_assets/Stress ball_.png" id="10_5nwjq"]
+[ext_resource type="AudioStream" uid="uid://t8gdr8cmnx7m" path="res://assets/sfx/freesound_community-cartoon-slurp-37066.mp3" id="10_f4j1x"]
+[ext_resource type="Texture2D" uid="uid://cui6unmg8inqo" path="res://assets/Interactives/Dial red.png" id="10_ouso4"]
+[ext_resource type="Script" uid="uid://d1hbdurrwvqjv" path="res://scenes/main/click_prop.gd" id="11_7dg2i"]
+[ext_resource type="PackedScene" uid="uid://y7si3tffpp1l" path="res://scenes/objects/slider.tscn" id="11_blune"]
+[ext_resource type="AudioStream" uid="uid://dy40swb6tm164" path="res://assets/sfx/cute-squeaky-toy-noise.mp3" id="12_08tbl"]
+[ext_resource type="Texture2D" uid="uid://bil5j4b7peuu1" path="res://assets/Interactives/Slider rail knob green.png" id="12_th5th"]
+[ext_resource type="Texture2D" uid="uid://lno2a5ytcwn1" path="res://assets/Interactives/Slider rail knob red.png" id="13_7smn1"]
+[ext_resource type="PackedScene" uid="uid://dkeatdkogvjg1" path="res://scenes/objects/switch.tscn" id="14_raeie"]
+[ext_resource type="Texture2D" uid="uid://bg26vs4dauhl" path="res://assets/Interactives/Dial yellow.png" id="15_5nwjq"]
+[ext_resource type="Texture2D" uid="uid://5mm58f7lvcj0" path="res://assets/Office_assets/Panel left (updated).png" id="15_6miv3"]
+[ext_resource type="Texture2D" uid="uid://o2ubrvmcdgqw" path="res://assets/Interactives/Switch red off.png" id="15_hxu8e"]
+[ext_resource type="Script" uid="uid://dldr4k2v6g86r" path="res://scenes/main/v_box_container.gd" id="16_ftp6y"]
+[ext_resource type="Texture2D" uid="uid://076p4mh3ca1t" path="res://assets/Interactives/Switch Green off.png" id="16_nvumn"]
+[ext_resource type="Script" uid="uid://cvvvl2so11j6o" path="res://scenes/main/panel.gd" id="16_pd34m"]
+[ext_resource type="Script" uid="uid://o3qqfs0hmhq0" path="res://scripts/ui/healthlabel.gd" id="16_yisfj"]
+[ext_resource type="Texture2D" uid="uid://dbguothvd2m5a" path="res://assets/Interactives/Switch red on.png" id="17_ii537"]
+[ext_resource type="Texture2D" uid="uid://qi1xc1m1nv48" path="res://assets/Interactives/Switch yellow off.png" id="17_ou6is"]
+[ext_resource type="PackedScene" uid="uid://ck5isoej55jeq" path="res://scenes/objects/button.tscn" id="18_necax"]
+[ext_resource type="Texture2D" uid="uid://onitono2vrsy" path="res://assets/Interactives/Slider rail knob yellow.png" id="19_g2upo"]
+[ext_resource type="Texture2D" uid="uid://b358kwpn15sbh" path="res://assets/Interactives/Button green.png" id="19_m4h2d"]
+[ext_resource type="Texture2D" uid="uid://blfyug0gmhbbc" path="res://assets/Interactives/Switch Green on.png" id="19_rofvo"]
+[ext_resource type="Texture2D" uid="uid://cbepm0q445fjk" path="res://assets/Interactives/Button red.png" id="20_p8abn"]
+[ext_resource type="Texture2D" uid="uid://pi5xjoh0rswp" path="res://assets/Interactives/Button yellow.png" id="21_s17dp"]
+[ext_resource type="Texture2D" uid="uid://8ybx2ormqkhq" path="res://assets/Interactives/Switch yellow on.png" id="21_tbnf8"]
+[ext_resource type="Texture2D" uid="uid://k0xds0xxnnd7" path="res://assets/Interactives/Button Green pressed.png" id="23_62atk"]
+[ext_resource type="Texture2D" uid="uid://dseh0rp50b2u3" path="res://assets/Interactives/Button red pressed.png" id="25_i7in8"]
+[ext_resource type="Texture2D" uid="uid://b6hxiccykx6d0" path="res://assets/Interactives/Button yellow pressed.png" id="27_gkmcc"]
+[ext_resource type="PackedScene" uid="uid://n6khyy6l4mvt" path="res://scenes/main/TopScreen/todolist_screen.tscn" id="28_i7in8"]
+[ext_resource type="PackedScene" uid="uid://cprm11lxeejm0" path="res://scenes/environments/nuclear_core.tscn" id="29_gkmcc"]
+[ext_resource type="PackedScene" uid="uid://bsgvlyyk448xo" path="res://scenes/environments/clock.tscn" id="30_7nlll"]
+[ext_resource type="Script" uid="uid://bmry6auh445no" path="res://scripts/core/managers/enemy_manager.gd" id="30_rofvo"]
+[ext_resource type="Script" uid="uid://dhhai7xq8alum" path="res://resources/enemies/creature_data.gd" id="31_ii537"]
+[ext_resource type="PackedScene" uid="uid://cmujy218dffif" path="res://scenes/main/daymanager.tscn" id="32_ii537"]
+[ext_resource type="Resource" uid="uid://dpkrc2x5egs5" path="res://resources/enemies/Medium/medium_cover.tres" id="32_rofvo"]
+[ext_resource type="Resource" uid="uid://b6wo4fpcj7iti" path="res://resources/enemies/test/defaut_fidgit.tres" id="36_6w6mm"]
+[ext_resource type="Resource" uid="uid://1wgaxn8161iv" path="res://resources/enemies/test/default_yoink.tres" id="37_os81g"]
+[ext_resource type="Resource" uid="uid://cbim0gnns6rii" path="res://resources/enemies/Medium/medium_shifter.tres" id="38_1k3ck"]
+[ext_resource type="PackedScene" uid="uid://dgi07ip1jqd2c" path="res://scenes/ui/paused_menu.tscn" id="44_i6fjx"]
+[ext_resource type="PackedScene" uid="uid://dr101c588bstu" path="res://scenes/ui/loose_screen.tscn" id="48_jucdw"]
+[ext_resource type="PackedScene" uid="uid://bnattun11ylgp" path="res://scenes/ui/win_screen.tscn" id="49_6miv3"]
+[ext_resource type="AudioStream" uid="uid://dj3q5ev60wyg5" path="res://Gameplay song.mp3" id="50_jucdw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_idvi7"]
+size = Vector2(318, 423.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_08tbl"]
+load_path = "res://.godot/imported/Stress ball_.png-138d263eb2d18811bd78842aa28b4f54.ctex"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_idvi7"]
+radius = 110.16351
+
+[node name="Main" type="Node2D" unique_id=1584516902]
+
+[node name="NuclearCore" parent="." unique_id=727353189 instance=ExtResource("29_gkmcc")]
+position = Vector2(0, -794)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="NuclearCore" unique_id=1619402026]
+bus = &"Sfx"
+
+[node name="Sprites" type="Node2D" parent="." unique_id=451391411]
+
+[node name="Background" type="Sprite2D" parent="Sprites" unique_id=1103857494]
+texture = ExtResource("1_hyk8p")
+
+[node name="Desk_Console" type="Sprite2D" parent="Sprites" unique_id=1023522651]
+texture = ExtResource("3_1k3ck")
+
+[node name="Lighbulb" type="Sprite2D" parent="Sprites" unique_id=408536346]
+texture = ExtResource("3_hujxm")
+
+[node name="IntercomOn" type="Sprite2D" parent="Sprites" unique_id=1022163249]
+texture = ExtResource("5_6miv3")
+
+[node name="Intercom" type="Sprite2D" parent="Sprites" unique_id=1125861942]
+texture = ExtResource("6_yisfj")
+
+[node name="MonitorLeft" type="Sprite2D" parent="Sprites" unique_id=1164485401]
+texture = ExtResource("6_a8run")
+
+[node name="MonitorRight" type="Sprite2D" parent="Sprites" unique_id=1232858014]
+texture = ExtResource("7_ouso4")
+
+[node name="Coffee" type="Sprite2D" parent="Sprites" unique_id=1792218910 node_paths=PackedStringArray("click_area", "sfx_player")]
+texture = ExtResource("9_6g32y")
+script = ExtResource("11_7dg2i")
+img1 = ExtResource("9_6g32y")
+img2 = ExtResource("9_6g32y")
+click_area = NodePath("Area2D")
+sfx_player = NodePath("AudioStreamPlayer")
+
+[node name="Area2D" type="Area2D" parent="Sprites/Coffee" unique_id=322009838]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprites/Coffee/Area2D" unique_id=580228128]
+position = Vector2(366, -152.25)
+shape = SubResource("RectangleShape2D_idvi7")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Sprites/Coffee" unique_id=820876334]
+stream = ExtResource("10_f4j1x")
+bus = &"Sfx"
+
+[node name="stressball" type="Sprite2D" parent="Sprites" unique_id=1634457929 node_paths=PackedStringArray("click_area", "sfx_player")]
+texture = SubResource("CompressedTexture2D_08tbl")
+script = ExtResource("11_7dg2i")
+img1 = ExtResource("10_5nwjq")
+img2 = ExtResource("10_5nwjq")
+click_area = NodePath("Area2D")
+sfx_player = NodePath("AudioStreamPlayer")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Sprites/stressball" unique_id=1653159030]
+stream = ExtResource("12_08tbl")
+bus = &"Sfx"
+
+[node name="Area2D" type="Area2D" parent="Sprites/stressball" unique_id=897093813]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprites/stressball/Area2D" unique_id=1118244518]
+position = Vector2(-475, -23)
+shape = SubResource("CircleShape2D_idvi7")
+
+[node name="Alarm" type="Sprite2D" parent="Sprites" unique_id=160162444]
+texture = ExtResource("9_5nwjq")
+
+[node name="Desk_Console2" type="Sprite2D" parent="Sprites" unique_id=88818160]
+z_index = -1
+position = Vector2(0, 80)
+texture = ExtResource("3_1k3ck")
+
+[node name="PanelLeft" type="Sprite2D" parent="Sprites" unique_id=790950134]
+position = Vector2(35, 0)
+texture = ExtResource("15_6miv3")
+
+[node name="Panel" type="Panel" parent="Sprites/PanelLeft" unique_id=1458141469]
+offset_left = -991.0
+offset_top = -1120.0
+offset_right = -623.0
+offset_bottom = -752.0
+mouse_filter = 2
+script = ExtResource("16_pd34m")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Sprites/PanelLeft/Panel" unique_id=1739589339]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.0
+offset_top = -20.0
+offset_right = 32.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("16_ftp6y")
+
+[node name="Label" type="Label" parent="Sprites/PanelLeft/Panel/VBoxContainer" unique_id=1147336947]
+layout_mode = 2
+theme_override_constants/outline_size = 15
+theme_override_font_sizes/font_size = 64
+text = "Core Health"
+horizontal_alignment = 1
+
+[node name="Health" type="Label" parent="Sprites/PanelLeft/Panel/VBoxContainer" unique_id=1900245395]
+layout_mode = 2
+theme_override_constants/outline_size = 15
+theme_override_font_sizes/font_size = 64
+text = "100"
+horizontal_alignment = 1
+script = ExtResource("16_yisfj")
+
+[node name="KnobContainer" type="Node2D" parent="." unique_id=1327772867]
+
+[node name="BlueKnob" parent="KnobContainer" unique_id=1474735230 instance=ExtResource("8_b1x3f")]
+position = Vector2(-816, 749)
+max_good = 0.8
+min_good = 0.3
+
+[node name="GreenKnob" parent="KnobContainer" unique_id=1361432262 instance=ExtResource("8_b1x3f")]
+position = Vector2(-819, 951)
+max_good = 0.8
+min_good = 0.3
+start_value = 0.1
+
+[node name="Dial" parent="KnobContainer/GreenKnob" index="1" unique_id=1988415658]
+texture = ExtResource("9_a8run")
+
+[node name="RedKnob" parent="KnobContainer" unique_id=729839455 instance=ExtResource("8_b1x3f")]
+position = Vector2(-607, 952)
+max_good = 0.8
+min_good = 0.3
+
+[node name="Dial" parent="KnobContainer/RedKnob" index="1" unique_id=1988415658]
+texture = ExtResource("10_ouso4")
+
+[node name="YellowKnob" parent="KnobContainer" unique_id=2093871947 instance=ExtResource("8_b1x3f")]
+position = Vector2(-616, 753)
+max_good = 0.8
+min_good = 0.3
+
+[node name="Dial" parent="KnobContainer/YellowKnob" index="1" unique_id=1988415658]
+texture = ExtResource("15_5nwjq")
+
+[node name="BlueSlider" parent="KnobContainer" unique_id=1925073342 instance=ExtResource("11_blune")]
+position = Vector2(-190, 768)
+max_good = 0.7
+min_good = 0.3
+value = 0.9
+
+[node name="GreenSlider" parent="KnobContainer" unique_id=2040272538 instance=ExtResource("11_blune")]
+position = Vector2(7, 765)
+max_good = 0.7
+min_good = 0.3
+
+[node name="Sprite2D" parent="KnobContainer/GreenSlider/Knob" parent_id_path=PackedInt32Array(2040272538, 575575154) index="0" unique_id=610146289]
+texture = ExtResource("12_th5th")
+
+[node name="RedSlider" parent="KnobContainer" unique_id=1468552866 instance=ExtResource("11_blune")]
+position = Vector2(201, 767)
+max_good = 0.7
+min_good = 0.3
+
+[node name="Sprite2D" parent="KnobContainer/RedSlider/Knob" parent_id_path=PackedInt32Array(1468552866, 575575154) index="0" unique_id=610146289]
+texture = ExtResource("13_7smn1")
+
+[node name="YellowSlider" parent="KnobContainer" unique_id=900640782 instance=ExtResource("11_blune")]
+position = Vector2(0, 260)
+rotation = -1.5707964
+max_good = 0.7
+min_good = 0.3
+
+[node name="Sprite2D" parent="KnobContainer/YellowSlider/Knob" parent_id_path=PackedInt32Array(900640782, 575575154) index="0" unique_id=610146289]
+texture = ExtResource("19_g2upo")
+
+[node name="CollisionShape2D" parent="KnobContainer/YellowSlider/Knob" parent_id_path=PackedInt32Array(900640782, 575575154) index="1" unique_id=205058884]
+position = Vector2(20, -4)
+
+[node name="BlueSwitch" parent="KnobContainer" unique_id=545947933 instance=ExtResource("14_raeie")]
+position = Vector2(586, 372)
+
+[node name="RedSwitch" parent="KnobContainer" unique_id=1466051112 instance=ExtResource("14_raeie")]
+position = Vector2(438, 367)
+is_on = true
+
+[node name="OffSprite" parent="KnobContainer/RedSwitch" index="1" unique_id=766941050]
+texture = ExtResource("15_hxu8e")
+
+[node name="OnSprite" parent="KnobContainer/RedSwitch" index="2" unique_id=1160404122]
+texture = ExtResource("17_ii537")
+
+[node name="GreenSwitch" parent="KnobContainer" unique_id=1368356567 instance=ExtResource("14_raeie")]
+position = Vector2(744, 369)
+is_on = true
+
+[node name="OffSprite" parent="KnobContainer/GreenSwitch" index="1" unique_id=766941050]
+texture = ExtResource("16_nvumn")
+
+[node name="OnSprite" parent="KnobContainer/GreenSwitch" index="2" unique_id=1160404122]
+texture = ExtResource("19_rofvo")
+
+[node name="YellowSwitch" parent="KnobContainer" unique_id=1177506255 instance=ExtResource("14_raeie")]
+position = Vector2(887, 367)
+is_on = true
+
+[node name="OffSprite" parent="KnobContainer/YellowSwitch" index="1" unique_id=766941050]
+texture = ExtResource("17_ou6is")
+
+[node name="OnSprite" parent="KnobContainer/YellowSwitch" index="2" unique_id=1160404122]
+texture = ExtResource("21_tbnf8")
+
+[node name="BlueButton" parent="KnobContainer" unique_id=472445866 instance=ExtResource("18_necax")]
+position = Vector2(497, 956)
+good_state = true
+
+[node name="GreenButton" parent="KnobContainer" unique_id=290533736 instance=ExtResource("18_necax")]
+position = Vector2(703, 959)
+good_state = true
+
+[node name="SpriteReleased" parent="KnobContainer/GreenButton" index="1" unique_id=1615430471]
+texture = ExtResource("19_m4h2d")
+
+[node name="SpritePressed" parent="KnobContainer/GreenButton" index="2" unique_id=544318507]
+texture = ExtResource("23_62atk")
+
+[node name="RedButton" parent="KnobContainer" unique_id=1164695282 instance=ExtResource("18_necax")]
+position = Vector2(491, 741)
+
+[node name="SpriteReleased" parent="KnobContainer/RedButton" index="1" unique_id=1615430471]
+texture = ExtResource("20_p8abn")
+
+[node name="SpritePressed" parent="KnobContainer/RedButton" index="2" unique_id=544318507]
+texture = ExtResource("25_i7in8")
+
+[node name="YellowButton" parent="KnobContainer" unique_id=1759641531 instance=ExtResource("18_necax")]
+position = Vector2(704, 744)
+good_state = true
+
+[node name="SpriteReleased" parent="KnobContainer/YellowButton" index="1" unique_id=1615430471]
+texture = ExtResource("21_s17dp")
+
+[node name="SpritePressed" parent="KnobContainer/YellowButton" index="2" unique_id=544318507]
+texture = ExtResource("27_gkmcc")
+
+[node name="TodolistScreen" parent="." unique_id=1262367180 instance=ExtResource("28_i7in8")]
+position = Vector2(-965, -648)
+
+[node name="Screen2" parent="TodolistScreen" index="0" unique_id=43785931]
+offset_right = 330.0
+offset_bottom = 540.0
+color = Color(0.0627451, 0.0627451, 0.0627451, 0)
+
+[node name="MarginContainer" parent="TodolistScreen/Screen2" index="0" unique_id=1120550885]
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="Screen1" parent="TodolistScreen" index="1" unique_id=1622167840]
+offset_left = 1572.0
+offset_top = -27.0
+offset_right = 1959.0
+offset_bottom = 529.0
+color = Color(0.0627451, 0.0627451, 0.0627451, 0)
+
+[node name="MarginContainer" parent="TodolistScreen/Screen1" index="0" unique_id=328215858]
+offset_right = 375.0
+offset_bottom = 586.0
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+
+[node name="TodoContainer2" parent="TodolistScreen/Screen1/MarginContainer/Control" parent_id_path=PackedInt32Array(1262367180, 288904423) index="0" unique_id=1895292034]
+offset_right = 298.0
+
+[node name="MarginContainer5" type="MarginContainer" parent="TodolistScreen/Screen1" index="1" unique_id=1114218861]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 50
+
+[node name="Clock" parent="." unique_id=658351198 instance=ExtResource("30_7nlll")]
+position = Vector2(-31, -46)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1149700546 groups=["PlayerCam"]]
+position = Vector2(0, 580)
+zoom = Vector2(0.95, 0.95)
+script = ExtResource("8_yyfjg")
+
+[node name="Control" type="Control" parent="Camera2D" unique_id=988388005]
+layout_mode = 3
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1000.0
+offset_top = 550.0
+offset_right = 1000.0
+offset_bottom = 550.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="Label" type="Label" parent="Camera2D/Control" unique_id=1255797879]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -57.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 0.627451)
+text = "version"
+
+[node name="Daymanager" parent="." unique_id=2080712405 groups=["DayManager"] instance=ExtResource("32_ii537")]
+
+[node name="justforenemies" type="Camera2D" parent="." unique_id=852161796 groups=["MainCamera"]]
+position = Vector2(0, 700)
+zoom = Vector2(0.8, 0.9)
+
+[node name="enemy_manager" type="Node2D" parent="." unique_id=1463917929 node_paths=PackedStringArray("blocker_spot")]
+position = Vector2(77, 11)
+script = ExtResource("30_rofvo")
+creature_types = Array[ExtResource("31_ii537")]([ExtResource("32_rofvo"), ExtResource("36_6w6mm"), ExtResource("37_os81g"), ExtResource("38_1k3ck")])
+manager_cooldown = 2.0
+blocker_spot = NodePath("../blockerspot")
+
+[node name="blockerspot" type="Node2D" parent="." unique_id=1497348163]
+position = Vector2(-369.37, -690)
+rotation = -3.1415925
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1708731130]
+
+[node name="PausedMenu" parent="CanvasLayer" unique_id=896053639 instance=ExtResource("44_i6fjx")]
+
+[node name="LooseScreen" parent="CanvasLayer" unique_id=1549781571 instance=ExtResource("48_jucdw")]
+
+[node name="WinScreen" parent="CanvasLayer" unique_id=1772729003 instance=ExtResource("49_6miv3")]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1369354748]
+stream = ExtResource("50_jucdw")
+autoplay = true
+bus = &"Music"
+parameters/looping = true
+
+[editable path="KnobContainer/GreenKnob"]
+[editable path="KnobContainer/RedKnob"]
+[editable path="KnobContainer/YellowKnob"]
+[editable path="KnobContainer/GreenSlider"]
+[editable path="KnobContainer/RedSlider"]
+[editable path="KnobContainer/YellowSlider"]
+[editable path="KnobContainer/RedSwitch"]
+[editable path="KnobContainer/GreenSwitch"]
+[editable path="KnobContainer/YellowSwitch"]
+[editable path="KnobContainer/GreenButton"]
+[editable path="KnobContainer/RedButton"]
+[editable path="KnobContainer/YellowButton"]
+[editable path="TodolistScreen"]

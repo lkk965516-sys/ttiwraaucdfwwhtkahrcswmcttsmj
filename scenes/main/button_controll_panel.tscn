@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://br48p5s4ikk0y"]
+
+[ext_resource type="PackedScene" uid="uid://btybw6wym4rco" path="res://scenes/objects/knob.tscn" id="1_nbeub"]
+[ext_resource type="Script" uid="uid://bmry6auh445no" path="res://scripts/core/managers/enemy_manager.gd" id="1_xk6kw"]
+[ext_resource type="PackedScene" uid="uid://y7si3tffpp1l" path="res://scenes/objects/slider.tscn" id="2_qcucv"]
+[ext_resource type="PackedScene" uid="uid://ck5isoej55jeq" path="res://scenes/objects/button.tscn" id="3_wlrf4"]
+[ext_resource type="PackedScene" uid="uid://dkeatdkogvjg1" path="res://scenes/objects/switch.tscn" id="4_5tf0a"]
+[ext_resource type="PackedScene" uid="uid://onttsh64pu0s" path="res://scenes/main/debugger.tscn" id="5_bh6gl"]
+
+[node name="ButtonControllPanel" type="Node2D" unique_id=1427432879]
+script = ExtResource("1_xk6kw")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=397682451]
+offset_right = 1153.0
+offset_bottom = 648.0
+mouse_behavior_recursive = 1
+color = Color(0.427493, 0.42749307, 0.42749307, 1)
+
+[node name="Knob" parent="." unique_id=1474735230 instance=ExtResource("1_nbeub")]
+position = Vector2(269, 415)
+
+[node name="stolen_wait2" type="Node2D" parent="Knob" unique_id=260415419]
+position = Vector2(-139, 6)
+
+[node name="Knob2" parent="." unique_id=1335920724 instance=ExtResource("1_nbeub")]
+position = Vector2(449, 421)
+
+[node name="stolen_wait2" type="Node2D" parent="Knob2" unique_id=1736629444]
+position = Vector2(132, 0)
+
+[node name="Slider" parent="." unique_id=1925073342 instance=ExtResource("2_qcucv")]
+position = Vector2(852, 321)
+
+[node name="stolen_wait2" type="Node2D" parent="Slider" unique_id=2051055706]
+position = Vector2(-134, -139)
+
+[node name="Slider2" parent="." unique_id=115257670 instance=ExtResource("2_qcucv")]
+position = Vector2(1014, 318)
+
+[node name="stolen_wait2" type="Node2D" parent="Slider2" unique_id=1860228710]
+position = Vector2(-287, 206)
+
+[node name="Button" parent="." unique_id=472445866 instance=ExtResource("3_wlrf4")]
+position = Vector2(281, 256)
+
+[node name="stolen_wait2" type="Node2D" parent="Button" unique_id=48414641]
+position = Vector2(-150, 0)
+
+[node name="Switch" parent="." unique_id=545947933 instance=ExtResource("4_5tf0a")]
+position = Vector2(280, 119)
+
+[node name="stolen_wait2" type="Node2D" parent="Switch" unique_id=1875842274]
+position = Vector2(-159, -8)
+
+[node name="Button2" parent="." unique_id=410833936 instance=ExtResource("3_wlrf4")]
+position = Vector2(445, 259)
+
+[node name="stolen_wait2" type="Node2D" parent="Button2" unique_id=1301286091]
+position = Vector2(135, -16)
+
+[node name="Switch2" parent="." unique_id=314777602 instance=ExtResource("4_5tf0a")]
+position = Vector2(436, 115)
+
+[node name="stolen_wait2" type="Node2D" parent="Switch2" unique_id=1199880485]
+position = Vector2(155, -5)
+
+[node name="Debugger" parent="." unique_id=1643917713 instance=ExtResource("5_bh6gl")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 59.0
+offset_bottom = 23.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="cam1" type="Camera2D" parent="." unique_id=1790390325 groups=["MainCamera"]]
+position = Vector2(579, 325)
+enabled = false

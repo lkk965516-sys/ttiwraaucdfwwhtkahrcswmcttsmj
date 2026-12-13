@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://crdjvkrvr8plo"]
+
+[ext_resource type="Script" uid="uid://c3yuumqkgs5jp" path="res://scripts/gameplay/enemies/shifter.gd" id="1_qicew"]
+[ext_resource type="AudioStream" uid="uid://v3wc0cmoky8f" path="res://assets/sfx/dragon-studio-cartoon-kitten-meow-487668.mp3" id="2_igp8w"]
+
+[node name="Shifter" type="Node2D" unique_id=770275977 node_paths=PackedStringArray("sfx") groups=["creatures"]]
+script = ExtResource("1_qicew")
+sfx = NodePath("AudioStreamPlayer")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2123850712]
+stream = ExtResource("2_igp8w")
+volume_db = -14.0
+bus = &"Sfx"

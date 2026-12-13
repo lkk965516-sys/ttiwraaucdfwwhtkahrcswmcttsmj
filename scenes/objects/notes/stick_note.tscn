@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://ixsgtwbhk4f8"]
+
+[ext_resource type="Script" uid="uid://dgp3iqqj27ykk" path="res://scripts/core/util/sticky_note/sticky_note.gd" id="1_ma10l"]
+[ext_resource type="Texture2D" uid="uid://qxs2acja4i3u" path="res://assets/sticky_notes/uncrumpled/post_it_one.PNG" id="2_m81st"]
+[ext_resource type="AudioStream" uid="uid://jhq2pol83sp4" path="res://assets/sticky_notes/crumpled/creatorshome-turn-a-page-336933.mp3" id="2_ma10l"]
+[ext_resource type="AudioStream" uid="uid://dhqw8ut5sl1w0" path="res://assets/sticky_notes/uncrumpled/freesound_community-paper-crumpling-107803.mp3" id="3_cujdt"]
+[ext_resource type="Texture2D" uid="uid://cbynklgp3b8w8" path="res://assets/sticky_notes/crumpled/paper_yellow_frame_2.png" id="3_o2u3t"]
+[ext_resource type="Texture2D" uid="uid://db21ud2wxi2ev" path="res://assets/sticky_notes/uncrumpled/post_it_two.PNG" id="4_ao17n"]
+[ext_resource type="Texture2D" uid="uid://bm3w2k70l7vp5" path="res://assets/sticky_notes/uncrumpled/post_it_three.PNG" id="5_6n7et"]
+[ext_resource type="Texture2D" uid="uid://t6vejq8q8g6u" path="res://assets/sticky_notes/uncrumpled/post_it_four.PNG" id="6_qrpkp"]
+[ext_resource type="Texture2D" uid="uid://w2alpsc6064a" path="res://assets/sticky_notes/uncrumpled/post_it_five.PNG" id="7_80wc1"]
+[ext_resource type="Texture2D" uid="uid://d0yujpl0rlwh6" path="res://assets/sticky_notes/uncrumpled/post_it_six.PNG" id="8_ui52m"]
+[ext_resource type="Texture2D" uid="uid://ckhqi5k0u4a44" path="res://assets/sticky_notes/crumpled/paper_green_frame_2.png" id="9_8vi6b"]
+[ext_resource type="Texture2D" uid="uid://fiuhs5cjuw1s" path="res://assets/sticky_notes/uncrumpled/post_it_eleven.PNG" id="10_ijsit"]
+[ext_resource type="Texture2D" uid="uid://bvhpppdlfceox" path="res://assets/sticky_notes/uncrumpled/post_it_ten.PNG" id="11_dlua8"]
+[ext_resource type="Texture2D" uid="uid://b824btm572foc" path="res://assets/sticky_notes/uncrumpled/post_it_nine.PNG" id="12_o6j5p"]
+[ext_resource type="Texture2D" uid="uid://dlm2ki8s36jet" path="res://assets/sticky_notes/uncrumpled/post_it_eight.PNG" id="13_rq7hm"]
+[ext_resource type="Texture2D" uid="uid://dhd8rfvw862u5" path="res://assets/sticky_notes/uncrumpled/post_it_seven.PNG" id="14_pha3t"]
+[ext_resource type="Texture2D" uid="uid://btcj3inr200pl" path="res://assets/sticky_notes/uncrumpled/post_it_thirteen.PNG" id="15_y7xct"]
+[ext_resource type="Texture2D" uid="uid://n876qjpvdvo" path="res://assets/sticky_notes/uncrumpled/post_it_fourteen.PNG" id="16_3h5uu"]
+[ext_resource type="Texture2D" uid="uid://b4vd0wt2gd4mr" path="res://assets/sticky_notes/uncrumpled/post_it_twelve.PNG" id="17_3m122"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2rh0i"]
+size = Vector2(401, 378.125)
+
+[node name="StickNote" type="Node2D" unique_id=1772792800 node_paths=PackedStringArray("body", "sprite", "area_2d", "click_sound", "crumple_sound")]
+script = ExtResource("1_ma10l")
+texture_dict = Dictionary[Texture2D, Texture2D]({
+ExtResource("2_m81st"): ExtResource("3_o2u3t"),
+ExtResource("4_ao17n"): ExtResource("3_o2u3t"),
+ExtResource("5_6n7et"): ExtResource("3_o2u3t"),
+ExtResource("6_qrpkp"): ExtResource("3_o2u3t"),
+ExtResource("7_80wc1"): ExtResource("3_o2u3t"),
+ExtResource("8_ui52m"): ExtResource("9_8vi6b"),
+ExtResource("10_ijsit"): ExtResource("9_8vi6b"),
+ExtResource("11_dlua8"): ExtResource("9_8vi6b"),
+ExtResource("12_o6j5p"): ExtResource("9_8vi6b"),
+ExtResource("13_rq7hm"): ExtResource("9_8vi6b"),
+ExtResource("14_pha3t"): ExtResource("9_8vi6b"),
+ExtResource("15_y7xct"): ExtResource("9_8vi6b"),
+ExtResource("16_3h5uu"): ExtResource("9_8vi6b"),
+ExtResource("17_3m122"): ExtResource("9_8vi6b")
+})
+body = NodePath("Body")
+sprite = NodePath("Body/Area2D/Sprite2D")
+area_2d = NodePath("Body/Area2D")
+click_sound = NodePath("sound/ClickSound")
+crumple_sound = NodePath("sound/CrumpleSound")
+hold_time = 0.30000000000000004
+shake_strength = 2.5
+crumpled_scale = 0.7999999999999999
+gravity = 1700.0
+throw_multiplier = 0.6
+max_speed = 1900.0
+
+[node name="Body" type="Node2D" parent="." unique_id=1068679583]
+scale = Vector2(0.9, 0.9)
+
+[node name="Area2D" type="Area2D" parent="Body" unique_id=1315969147]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Body/Area2D" unique_id=1274176313]
+position = Vector2(-3.5, 4.9375)
+shape = SubResource("RectangleShape2D_2rh0i")
+
+[node name="Sprite2D" type="Sprite2D" parent="Body/Area2D" unique_id=942699857]
+z_index = 99
+position = Vector2(24, -9)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("5_6n7et")
+
+[node name="sound" type="Node" parent="." unique_id=1139004708]
+
+[node name="ClickSound" type="AudioStreamPlayer" parent="sound" unique_id=40285274]
+stream = ExtResource("2_ma10l")
+volume_db = -30.0
+bus = &"Sfx"
+
+[node name="CrumpleSound" type="AudioStreamPlayer" parent="sound" unique_id=396381055]
+stream = ExtResource("3_cujdt")
+volume_db = -7.0
+bus = &"Sfx"

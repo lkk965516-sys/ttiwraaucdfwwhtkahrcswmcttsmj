@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bn70ldog3twtj"]
+
+[ext_resource type="PackedScene" uid="uid://br48p5s4ikk0y" path="res://scenes/main/button_controll_panel.tscn" id="1_3osyp"]
+[ext_resource type="PackedScene" uid="uid://n6khyy6l4mvt" path="res://scenes/main/TopScreen/todolist_screen.tscn" id="2_atfn1"]
+[ext_resource type="PackedScene" uid="uid://cprm11lxeejm0" path="res://scenes/environments/nuclear_core.tscn" id="3_atfn1"]
+[ext_resource type="PackedScene" uid="uid://bsgvlyyk448xo" path="res://scenes/environments/clock.tscn" id="4_l01a6"]
+[ext_resource type="PackedScene" uid="uid://cmujy218dffif" path="res://scenes/main/daymanager.tscn" id="5_5h3u1"]
+
+[node name="Mainscene" type="Node2D" unique_id=2105657043]
+
+[node name="ButtonControllPanel" parent="." unique_id=1427432879 instance=ExtResource("1_3osyp")]
+
+[node name="cam1" type="Camera2D" parent="." unique_id=782155619 groups=["MainCamera"]]
+zoom = Vector2(0.5, 0.5)
+
+[node name="TodolistScreen" parent="." unique_id=1262367180 instance=ExtResource("2_atfn1")]
+position = Vector2(-16, -641)
+
+[node name="NuclearCore" parent="." unique_id=727353189 instance=ExtResource("3_atfn1")]
+position = Vector2(-713, -60)
+
+[node name="Clock" parent="." unique_id=658351198 instance=ExtResource("4_l01a6")]
+position = Vector2(-588, 43)
+
+[node name="Daymanager" parent="." unique_id=2080712405 instance=ExtResource("5_5h3u1")]

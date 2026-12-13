@@ -1,0 +1,266 @@
+[gd_scene format=3 uid="uid://6ybcnqet2bla"]
+
+[ext_resource type="Script" uid="uid://f7uos7xpl6bx" path="res://scripts/core/systems/mainmenu.gd" id="1_xx558"]
+[ext_resource type="Texture2D" uid="uid://ckkb5hsspkba7" path="res://assets/Mainmenu/Untitled6.png" id="2_0c8eh"]
+[ext_resource type="PackedScene" uid="uid://ca7vs0gbwcsyk" path="res://scenes/main/Fade_transition.tscn" id="2_iyalv"]
+[ext_resource type="Script" uid="uid://cvvvl2so11j6o" path="res://scenes/main/panel.gd" id="3_gkqik"]
+[ext_resource type="AudioStream" uid="uid://vcr1nou7midh" path="res://assets/Mainmenu/Menu song.wav" id="4_0c8eh"]
+[ext_resource type="PackedScene" uid="uid://ixsgtwbhk4f8" path="res://scenes/objects/notes/stick_note.tscn" id="4_eytmo"]
+[ext_resource type="Script" uid="uid://j3pmnojooxor" path="res://scenes/main/texture_rect.gd" id="5_gkqik"]
+[ext_resource type="Texture2D" uid="uid://c2ae2a2luugir" path="res://assets/Mainmenu/vingete2nize.png" id="6_38sq7"]
+[ext_resource type="Texture2D" uid="uid://b0perkl7u27oo" path="res://assets/Mainmenu/tutorialpanel.png" id="7_5mju5"]
+[ext_resource type="PackedScene" uid="uid://h7df17go5yak" path="res://scenes/ui/settings_menu.tscn" id="8_7nsxf"]
+[ext_resource type="AudioStream" uid="uid://cwt8qlj18maj3" path="res://assets/sfx/dragon-studio-button-press-382713.mp3" id="8_k3wtu"]
+[ext_resource type="Script" uid="uid://clt5kc2vcvl2k" path="res://scenes/main/h_slider_2.gd" id="10_2xyva"]
+[ext_resource type="Script" uid="uid://2n62m7csypkb" path="res://scenes/main/h_slider_3.gd" id="11_5mju5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4r728"]
+bg_color = Color(0.18039216, 0.18039216, 0.18039216, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0, 1, 0, 0.6)
+shadow_size = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7nsxf"]
+bg_color = Color(0.18039216, 0.18039216, 0.18039216, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(0, 0.8352941, 0, 0.5529412)
+shadow_size = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0qatb"]
+bg_color = Color(0.18039216, 0.18039216, 0.18039216, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_size = 15
+
+[node name="Mainmenu" type="Node2D" unique_id=2038426958 node_paths=PackedStringArray("ssfx")]
+script = ExtResource("1_xx558")
+ssfx = NodePath("click")
+
+[node name="Button_manager" type="Control" parent="." unique_id=78150945]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="FadeTransition" parent="." unique_id=1301796743 instance=ExtResource("2_iyalv")]
+z_index = 196
+
+[node name="Root" type="CanvasLayer" parent="." unique_id=941543936]
+
+[node name="Panel" type="Panel" parent="Root" unique_id=1298645312]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_gkqik")
+
+[node name="TextureRect" type="TextureRect" parent="Root/Panel" unique_id=1574990948]
+layout_mode = 0
+offset_left = -4.0
+offset_top = -88.0
+offset_right = 2356.0
+offset_bottom = 1552.0
+scale = Vector2(0.82, 0.82)
+texture = ExtResource("2_0c8eh")
+script = ExtResource("5_gkqik")
+
+[node name="Vignet" type="TextureRect" parent="Root/Panel" unique_id=1631761027]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_38sq7")
+expand_mode = 1
+
+[node name="ColorRect" type="ColorRect" parent="Root/Panel" unique_id=6683344]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.20784314)
+
+[node name="MarginContainer2" type="MarginContainer" parent="Root/Panel" unique_id=590950340]
+layout_mode = 0
+offset_right = 627.0
+offset_bottom = 440.0
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+
+[node name="Title" type="RichTextLabel" parent="Root/Panel/MarginContainer2" unique_id=548015460]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7647059)
+theme_override_constants/shadow_outline_size = 5
+bbcode_enabled = true
+text = "[center]
+[font_size=20][color=#e6e0c9]THAT TIME I WAS REINCARNATED AS AN[/color][/font_size]
+
+[font_size=34][color=#e6e0c9][b]UNDERPAID, COFFEE-DEPENDENT[/b][/color][/font_size]
+
+[font_size=34][color=#e6e0c9][b] FACTORY WORKER[/b][/color][/font_size]
+
+[font_size=20][color=#e6e0c9]WHO HAS TO KEEP A[/color][/font_size]
+
+[font_size=64][color=#8CFF00][b]HIGHLY REACTIVE CORE[/b][/color][/font_size]
+
+[font_size=20][color=#e6e0c9]STABLE WHILE MUTANT CATS ATTEMPT TO SABOTAGE MY JOB.[/color][/font_size]
+[/center]"
+autowrap_mode = 0
+tab_size = 2
+
+[node name="StickNote" parent="Root/Panel" unique_id=1772792800 instance=ExtResource("4_eytmo")]
+position = Vector2(354.00003, 719.00006)
+rotation = 0.34906584
+scale = Vector2(0.12, 0.12)
+
+[node name="MarginContainer" type="MarginContainer" parent="Root/Panel" unique_id=645423296]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -400.0
+offset_top = -626.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Root/Panel/MarginContainer" unique_id=1402806276]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 42
+alignment = 1
+
+[node name="Play" type="Button" parent="Root/Panel/MarginContainer/VBoxContainer" unique_id=543870027]
+custom_minimum_size = Vector2(400, 125)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 75
+theme_override_styles/normal = SubResource("StyleBoxFlat_4r728")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7nsxf")
+text = "Play"
+
+[node name="Difficulty" type="Button" parent="Root/Panel/MarginContainer/VBoxContainer" unique_id=13057464]
+custom_minimum_size = Vector2(400, 125)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_0qatb")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7nsxf")
+
+[node name="Difficulty" type="Label" parent="Root/Panel/MarginContainer/VBoxContainer/Difficulty" unique_id=239134763]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 83.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 60
+text = "Difficulty"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Difficulty_text" type="Label" parent="Root/Panel/MarginContainer/VBoxContainer/Difficulty" unique_id=132871201]
+layout_mode = 0
+offset_top = 63.0
+offset_right = 400.0
+offset_bottom = 125.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 40
+text = "< Medium >"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Settings" type="Button" parent="Root/Panel/MarginContainer/VBoxContainer" unique_id=1265893940]
+custom_minimum_size = Vector2(400, 125)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 75
+theme_override_styles/normal = SubResource("StyleBoxFlat_0qatb")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7nsxf")
+text = "Settings"
+
+[node name="Tutorial" type="Button" parent="Root/Panel/MarginContainer/VBoxContainer" unique_id=279013688]
+custom_minimum_size = Vector2(400, 125)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 75
+theme_override_styles/normal = SubResource("StyleBoxFlat_0qatb")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7nsxf")
+text = "Tutorial"
+
+[node name="Tutorial" type="TextureRect" parent="Root" unique_id=242970358]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_5mju5")
+
+[node name="MarginContainer" type="MarginContainer" parent="Root/Tutorial" unique_id=1938025077]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -425.0
+offset_top = -150.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="Back" type="Button" parent="Root/Tutorial/MarginContainer" unique_id=57069812]
+custom_minimum_size = Vector2(400, 125)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 75
+theme_override_styles/normal = SubResource("StyleBoxFlat_0qatb")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7nsxf")
+text = "Back"
+
+[node name="SettingsMenu" parent="Root" unique_id=896053639 instance=ExtResource("8_7nsxf")]
+
+[node name="HSlider2" parent="Root/SettingsMenu/PanelContainer/MarginContainer/VBoxContainer" parent_id_path=PackedInt32Array(896053639, 2028779465) index="3" unique_id=1933583753]
+script = ExtResource("10_2xyva")
+
+[node name="HSlider3" parent="Root/SettingsMenu/PanelContainer/MarginContainer/VBoxContainer" parent_id_path=PackedInt32Array(896053639, 2028779465) index="5" unique_id=1315003304]
+script = ExtResource("11_5mju5")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=727414197]
+stream = ExtResource("4_0c8eh")
+volume_db = -9.0
+autoplay = true
+bus = &"Music"
+
+[node name="click" type="AudioStreamPlayer" parent="." unique_id=981559236]
+stream = ExtResource("8_k3wtu")
+bus = &"Sfx"
+
+[connection signal="pressed" from="Root/Panel/MarginContainer/VBoxContainer/Play" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Root/Panel/MarginContainer/VBoxContainer/Difficulty" to="." method="_on_difficulty_pressed"]
+[connection signal="pressed" from="Root/Panel/MarginContainer/VBoxContainer/Settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="Root/Panel/MarginContainer/VBoxContainer/Tutorial" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="Root/Panel/MarginContainer/VBoxContainer/Tutorial" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="Root/Tutorial/MarginContainer/Back" to="." method="_on_back_tutorial_pressed"]
+[connection signal="pressed" from="Root/SettingsMenu/PanelContainer/MarginContainer/VBoxContainer/BackButton" to="." method="back_from_settings_pressed"]
+
+[editable path="Root/SettingsMenu"]

@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://cprm11lxeejm0"]
+
+[ext_resource type="Script" uid="uid://bol45ug0jwbww" path="res://scripts/gameplay/mechanics/nuclear_core.gd" id="1_na15q"]
+[ext_resource type="PackedScene" uid="uid://dje1qy8ahvdqa" path="res://assets/ReactorAssets/Healthy/ReactorHealthy.fbx" id="2_g1oyr"]
+[ext_resource type="Material" uid="uid://de77rjdpu7qgx" path="res://assets/ReactorAssets/CoreMaterial.tres" id="3_e2xwp"]
+[ext_resource type="AudioStream" uid="uid://djyrw8v32brsh" path="res://assets/sfx/u_b2qv5n9jao-az-5-138707.mp3" id="5_vu2lq"]
+[ext_resource type="PackedScene" uid="uid://cjy2kxu7qmqtx" path="res://assets/ReactorAssets/Critical/CriticalStand.fbx" id="6_7tojx"]
+[ext_resource type="PackedScene" uid="uid://d1kbhce6el1mp" path="res://assets/ReactorAssets/Damaged/ReactorDamaged.fbx" id="6_l00si"]
+[ext_resource type="AudioStream" uid="uid://8vise8eyr5b8" path="res://assets/sfx/dragon-studio-nuclear-explosion-386181(1).mp3" id="6_pq06s"]
+[ext_resource type="PackedScene" uid="uid://banf67anlh5oh" path="res://assets/ReactorAssets/Critical/ReactorCritical.fbx" id="7_gfmjw"]
+[ext_resource type="Texture2D" uid="uid://y77sxif7t0jr" path="res://assets/Office_assets/Background.png" id="7_pq06s"]
+[ext_resource type="Texture2D" uid="uid://mreai3ir4l1f" path="res://assets/ReactorAssets/CoreReactorAlbedo.png" id="7_vgt7r"]
+[ext_resource type="PackedScene" uid="uid://bkwlxjf8eh884" path="res://assets/ReactorAssets/Damaged/DamagedStand.fbx" id="8_l00si"]
+[ext_resource type="PackedScene" uid="uid://betajyyq2evqh" path="res://assets/ReactorAssets/Healthy/HealthyStand.fbx" id="9_gfmjw"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_amtcg"]
+albedo_texture = ExtResource("7_vgt7r")
+
+[node name="NuclearCore" type="Node2D" unique_id=727353189 node_paths=PackedStringArray("boom", "beep", "healthy", "damaged", "critical", "Standhealthy", "Standdamaged", "Standcritical") groups=["Core"]]
+script = ExtResource("1_na15q")
+boom = NodePath("boom")
+beep = NodePath("bxxx")
+healthy = NodePath("SubViewportContainer/SubViewport/HealthModels/ReactorHealthy")
+damaged = NodePath("SubViewportContainer/SubViewport/HealthModels/ReactorDamaged")
+critical = NodePath("SubViewportContainer/SubViewport/HealthModels/ReactorCritical")
+Standhealthy = NodePath("SubViewportContainer/SubViewport/StandModels/HealthyStand")
+Standdamaged = NodePath("SubViewportContainer/SubViewport/StandModels/DamagedStand")
+Standcritical = NodePath("SubViewportContainer/SubViewport/StandModels/CriticalStand")
+corematerial = ExtResource("3_e2xwp")
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=2081363862]
+offset_left = -537.0
+offset_top = -441.0
+offset_right = 542.0
+offset_bottom = 638.0
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=1503126252]
+transparent_bg = true
+handle_input_locally = false
+msaa_3d = 1
+size = Vector2i(1079, 1079)
+render_target_update_mode = 4
+
+[node name="Camera3D" type="Camera3D" parent="SubViewportContainer/SubViewport" unique_id=1081396405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9576378, 3.7017946)
+fov = 87.7
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="SubViewportContainer/SubViewport" unique_id=1813125233]
+transform = Transform3D(1, 0, 0, 0, 0.809017, 0.58778524, 0, -0.58778524, 0.809017, 0, 0, 0)
+shadow_enabled = true
+shadow_transmittance_bias = 0.74
+
+[node name="HealthModels" type="Node3D" parent="SubViewportContainer/SubViewport" unique_id=1390311833]
+
+[node name="ReactorHealthy" parent="SubViewportContainer/SubViewport/HealthModels" unique_id=569160881 instance=ExtResource("2_g1oyr")]
+transform = Transform3D(0.97, 0, 0, 0, 0.97, 0, 0, 0, 0.97, 0, 0, 0)
+
+[node name="Healthy_001 Remeshed" parent="SubViewportContainer/SubViewport/HealthModels/ReactorHealthy" index="0" unique_id=772947701]
+material_override = ExtResource("3_e2xwp")
+
+[node name="ReactorDamaged" parent="SubViewportContainer/SubViewport/HealthModels" unique_id=1604511999 instance=ExtResource("6_l00si")]
+transform = Transform3D(0.97, 0, 0, 0, 0.97, 0, 0, 0, 0.97, 0, 0, 0)
+
+[node name="Healthy_001 Remeshed_003" parent="SubViewportContainer/SubViewport/HealthModels/ReactorDamaged" index="0" unique_id=1429814148]
+material_override = ExtResource("3_e2xwp")
+
+[node name="ReactorCritical" parent="SubViewportContainer/SubViewport/HealthModels" unique_id=1849794286 instance=ExtResource("7_gfmjw")]
+transform = Transform3D(0.97, 0, 0, 0, 0.97, 0, 0, 0, 0.97, 0, 0, 0)
+
+[node name="Healthy_001 Remeshed_002" parent="SubViewportContainer/SubViewport/HealthModels/ReactorCritical" index="0" unique_id=800150589]
+material_override = ExtResource("3_e2xwp")
+
+[node name="StandModels" type="Node3D" parent="SubViewportContainer/SubViewport" unique_id=380897819]
+
+[node name="CriticalStand" parent="SubViewportContainer/SubViewport/StandModels" unique_id=491738731 instance=ExtResource("6_7tojx")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Healthy_052" parent="SubViewportContainer/SubViewport/StandModels/CriticalStand" index="0" unique_id=305198587]
+material_override = SubResource("StandardMaterial3D_amtcg")
+
+[node name="DamagedStand" parent="SubViewportContainer/SubViewport/StandModels" unique_id=1331954279 instance=ExtResource("8_l00si")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Healthy_004" parent="SubViewportContainer/SubViewport/StandModels/DamagedStand" index="0" unique_id=403606659]
+material_override = SubResource("StandardMaterial3D_amtcg")
+
+[node name="HealthyStand" parent="SubViewportContainer/SubViewport/StandModels" unique_id=1197057645 instance=ExtResource("9_gfmjw")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="Healthy" parent="SubViewportContainer/SubViewport/StandModels/HealthyStand" index="0" unique_id=1777223532]
+material_override = SubResource("StandardMaterial3D_amtcg")
+
+[node name="bxxx" type="AudioStreamPlayer" parent="." unique_id=1360208839]
+stream = ExtResource("5_vu2lq")
+volume_db = -15.0
+bus = &"Sfx"
+
+[node name="boom" type="AudioStreamPlayer" parent="." unique_id=1618686947]
+stream = ExtResource("6_pq06s")
+volume_db = -21.0
+bus = &"Sfx"
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=457163738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1140.7849)
+modulate = Color(0.012285982, 0.006248608, 0.008135325, 1)
+pixel_size = 128.0
+texture = ExtResource("7_pq06s")
+
+[editable path="SubViewportContainer/SubViewport/HealthModels/ReactorHealthy"]
+[editable path="SubViewportContainer/SubViewport/HealthModels/ReactorDamaged"]
+[editable path="SubViewportContainer/SubViewport/HealthModels/ReactorCritical"]
+[editable path="SubViewportContainer/SubViewport/StandModels/CriticalStand"]
+[editable path="SubViewportContainer/SubViewport/StandModels/DamagedStand"]
+[editable path="SubViewportContainer/SubViewport/StandModels/HealthyStand"]

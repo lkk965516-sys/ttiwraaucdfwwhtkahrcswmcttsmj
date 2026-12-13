@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://n6khyy6l4mvt"]
+
+[ext_resource type="Script" uid="uid://ddq1f16s37kh7" path="res://scripts/core/systems/todolist.gd" id="1_38pfn"]
+[ext_resource type="AudioStream" uid="uid://cnlogn5ll0lwl" path="res://assets/sfx/soundshelfstudio-ui-success-chime-513565.mp3" id="2_0ml2o"]
+
+[node name="TodolistScreen" type="Node2D" unique_id=1262367180 node_paths=PackedStringArray("sfx")]
+script = ExtResource("1_38pfn")
+sfx = NodePath("AudioStreamPlayer")
+
+[node name="Screen2" type="ColorRect" parent="." unique_id=43785931]
+offset_right = 376.0
+offset_bottom = 646.0
+color = Color(0.06469653, 0.064696535, 0.0646965, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="Screen2" unique_id=1120550885]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="Control" type="Control" parent="Screen2/MarginContainer" unique_id=459618970]
+clip_contents = true
+layout_mode = 2
+
+[node name="TodoContainer1" type="VBoxContainer" parent="Screen2/MarginContainer/Control" unique_id=1960513381]
+layout_mode = 0
+offset_right = 268.0
+offset_bottom = 895.0
+theme_override_constants/separation = 25
+
+[node name="MarginContainer2" type="MarginContainer" parent="Screen2" unique_id=428035560]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+
+[node name="Label2" type="Label" parent="Screen2/MarginContainer2" unique_id=1602866411]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.078431375, 0.6666667, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_font_sizes/font_size = 32
+text = "TODO:"
+
+[node name="Screen1" type="ColorRect" parent="." unique_id=1622167840]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 1340.0
+offset_top = 1.0
+offset_right = 1920.0
+offset_bottom = 647.0
+grow_horizontal = 0
+color = Color(0.06469653, 0.064696535, 0.0646965, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="Screen1" unique_id=328215858]
+layout_mode = 0
+offset_right = 580.0
+offset_bottom = 646.0
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="Control" type="Control" parent="Screen1/MarginContainer" unique_id=288904423]
+clip_contents = true
+layout_mode = 2
+
+[node name="TodoContainer2" type="VBoxContainer" parent="Screen1/MarginContainer/Control" unique_id=1895292034]
+layout_mode = 0
+offset_right = 430.0
+offset_bottom = 895.0
+theme_override_constants/separation = 25
+
+[node name="MarginContainer2" type="MarginContainer" parent="Screen1" unique_id=620714664]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 50
+
+[node name="Label6" type="Label" parent="Screen1/MarginContainer2" unique_id=105234967]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.078431375, 0.6666667, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_font_sizes/font_size = 32
+text = ">"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1568600563]
+stream = ExtResource("2_0ml2o")
+volume_db = -5.0
+pitch_scale = 0.95

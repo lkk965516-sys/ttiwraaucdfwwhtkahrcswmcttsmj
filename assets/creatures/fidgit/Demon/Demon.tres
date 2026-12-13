@@ -1,0 +1,25 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://hlf7rvl8kypy"]
+
+[ext_resource type="Texture2D" uid="uid://n80rdfx73dif" path="res://assets/creatures/fidgit/Demon/IMG_3665.png" id="1_72khm"]
+[ext_resource type="Texture2D" uid="uid://3fqrguxdbuki" path="res://assets/creatures/fidgit/Demon/IMG_3666.png" id="2_e337t"]
+[ext_resource type="Texture2D" uid="uid://befndxkw3c0qh" path="res://assets/creatures/fidgit/Demon/IMG_3667.png" id="3_qqeop"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_72khm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_e337t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qqeop")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_e337t")
+}],
+"loop": 1,
+"name": &"twist",
+"speed": 4.0
+}]

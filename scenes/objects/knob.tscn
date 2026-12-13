@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://btybw6wym4rco"]
+
+[ext_resource type="Script" uid="uid://i3klhjhdqwf6" path="res://scripts/Knobs/knob.gd" id="1_clxut"]
+[ext_resource type="Texture2D" uid="uid://b0f1qiagp28q3" path="res://assets/Interactives/Dial blue.png" id="2_clxut"]
+[ext_resource type="Texture2D" uid="uid://6joud6roe5yv" path="res://assets/Interactives/Dial 1 missing.png" id="2_ugdwc"]
+[ext_resource type="AudioStream" uid="uid://dftljihktw8qj" path="res://assets/sfx/dragon-studio-light-switch-382712.mp3" id="3_ugdwc"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6rmpw"]
+radius = 78.0
+
+[node name="KnobButton" type="Area2D" unique_id=1474735230 node_paths=PackedStringArray("audioplayer") groups=["Knobs", "knobsiknobs"]]
+script = ExtResource("1_clxut")
+audioplayer = NodePath("AudioStreamPlayer")
+metadata/_edit_group_ = true
+
+[node name="Missing" type="Sprite2D" parent="." unique_id=1617383404]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_ugdwc")
+
+[node name="Dial" type="Sprite2D" parent="." unique_id=1988415658]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_clxut")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2105646893]
+shape = SubResource("CircleShape2D_6rmpw")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=57325128]
+stream = ExtResource("3_ugdwc")
+bus = &"Sfx"
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

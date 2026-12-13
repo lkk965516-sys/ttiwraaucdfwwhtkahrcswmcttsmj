@@ -1,0 +1,38 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bu3ut5pm3r426"]
+
+[ext_resource type="Texture2D" uid="uid://b2w51xfy6icna" path="res://assets/creatures/bocker/leave/leaving_blocker_frame_1.png" id="1_657gk"]
+[ext_resource type="Texture2D" uid="uid://bv0xdvp82g7ef" path="res://assets/creatures/bocker/leave/leaving_blocker_frame_2.png" id="2_loo45"]
+[ext_resource type="Texture2D" uid="uid://daunpydcwdr0q" path="res://assets/creatures/bocker/leave/leaving_blocker_frame_3.png" id="3_3arcx"]
+[ext_resource type="Texture2D" uid="uid://c1v7o4fk8q0lr" path="res://assets/creatures/bocker/leave/leaving_blocker_frame_4.png" id="4_73avj"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_657gk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_657gk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_loo45")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_loo45")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3arcx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3arcx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_73avj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_73avj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]

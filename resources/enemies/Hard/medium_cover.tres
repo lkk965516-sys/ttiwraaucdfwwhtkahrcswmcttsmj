@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CoverData" format=3 uid="uid://dg146tjiy76gh"]
+
+[ext_resource type="PackedScene" uid="uid://ixsgtwbhk4f8" path="res://scenes/objects/notes/stick_note.tscn" id="1_mq1k5"]
+[ext_resource type="PackedScene" uid="uid://f1vp6bb6tous" path="res://scenes/characters/Blocker.tscn" id="2_1ynwr"]
+[ext_resource type="Script" uid="uid://b4v4hl0fo52jt" path="res://resources/enemies/cover_data.gd" id="3_15p3o"]
+
+[resource]
+script = ExtResource("3_15p3o")
+note_scene = ExtResource("1_mq1k5")
+scene = ExtResource("2_1ynwr")
+clicks_for_kill = 20
+activity_level = 13
+spawn_activity = 15.0
+min_spawn_time = 25.0
+metadata/_custom_type_script = "uid://b4v4hl0fo52jt"

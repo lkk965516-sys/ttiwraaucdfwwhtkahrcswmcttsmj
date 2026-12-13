@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ShifterData" format=3 uid="uid://b6hmcsotn6kjo"]
+
+[ext_resource type="PackedScene" uid="uid://crdjvkrvr8plo" path="res://scenes/characters/shifter.tscn" id="1_r3e6p"]
+[ext_resource type="Script" uid="uid://tc07j0vr7dpi" path="res://resources/enemies/shifter_data.gd" id="2_xsrra"]
+
+[resource]
+script = ExtResource("2_xsrra")
+min_shift = 0.2
+scene = ExtResource("1_r3e6p")
+activity_level = 6
+max_count = 50
+spawn_activity = 5.0
+min_spawn_time = 10.0
+metadata/_custom_type_script = "uid://tc07j0vr7dpi"

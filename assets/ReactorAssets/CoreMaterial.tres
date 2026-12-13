@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://de77rjdpu7qgx"]
+
+[ext_resource type="Texture2D" uid="uid://dsjyd8e36djeb" path="res://assets/ReactorAssets/ReactorAlbedo.png" id="1_c0poa"]
+[ext_resource type="Texture2D" uid="uid://dt58jl21rd53y" path="res://assets/ReactorAssets/ReactorEmmisiveMap.png" id="2_ecmex"]
+[ext_resource type="Texture2D" uid="uid://oje047pqwly3" path="res://assets/ReactorAssets/Reactor_Roughness.png" id="3_bxiyc"]
+
+[resource]
+albedo_texture = ExtResource("1_c0poa")
+roughness_texture = ExtResource("3_bxiyc")
+emission_enabled = true
+emission = Color(0, 0.73333335, 0.85490197, 1)
+emission_energy_multiplier = 0.14
+emission_texture = ExtResource("2_ecmex")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="FidgitData" format=3 uid="uid://dp38rnp3gyhr5"]
+
+[ext_resource type="PackedScene" uid="uid://br5g5pvwme5jn" path="res://scenes/characters/fidgit.tscn" id="1_ug8m8"]
+[ext_resource type="Script" uid="uid://c45w30e3k06le" path="res://resources/enemies/fidgit_data.gd" id="2_wp3cv"]
+
+[resource]
+script = ExtResource("2_wp3cv")
+change_duration = 5.0
+flip_interval = 0.5
+speed_reach = 400
+scene = ExtResource("1_ug8m8")
+clicks_for_kill = 7
+activity_level = 6
+max_count = 3
+spawn_activity = 7.0
+min_spawn_time = 25.0
+metadata/_custom_type_script = "uid://c45w30e3k06le"

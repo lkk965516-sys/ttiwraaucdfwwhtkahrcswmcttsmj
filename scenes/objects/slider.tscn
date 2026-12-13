@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://y7si3tffpp1l"]
+
+[ext_resource type="Script" uid="uid://cwjsq4wvl1ea5" path="res://scripts/Knobs/slider.gd" id="1_0i6ie"]
+[ext_resource type="Texture2D" uid="uid://b6764lodwooe2" path="res://assets/Interactives/Slider rail.png" id="2_5tjfi"]
+[ext_resource type="Texture2D" uid="uid://cfaqgnqx4g4jy" path="res://assets/Interactives/Slider rail knob blue.png" id="3_0i6ie"]
+[ext_resource type="AudioStream" uid="uid://fd2v1sdaeq1s" path="res://assets/sfx/dragon-studio-super-fast-typing-435498.mp3" id="4_5tjfi"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5tjfi"]
+radius = 31.0
+height = 144.0
+
+[node name="Slider" type="Node2D" unique_id=1925073342 node_paths=PackedStringArray("audioplayer") groups=["Knobs", "knobsiknobs"]]
+script = ExtResource("1_0i6ie")
+audioplayer = NodePath("AudioStreamPlayer")
+metadata/_edit_group_ = true
+
+[node name="Track" type="Sprite2D" parent="." unique_id=1356194722]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_5tjfi")
+
+[node name="Knob" type="Area2D" parent="." unique_id=575575154]
+collision_layer = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Knob" unique_id=610146289]
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("3_0i6ie")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Knob" unique_id=205058884]
+position = Vector2(0, -4)
+shape = SubResource("CapsuleShape2D_5tjfi")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1229722824]
+stream = ExtResource("4_5tjfi")
+bus = &"Sfx"
+
+[connection signal="input_event" from="Knob" to="." method="_on_knob_input_event"]
+[connection signal="input_event" from="Knob" to="Knob" method="_on_input_event"]

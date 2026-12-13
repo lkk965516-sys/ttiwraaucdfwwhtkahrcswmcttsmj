@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://ck5isoej55jeq"]
+
+[ext_resource type="Script" uid="uid://bqt4wffnstqwp" path="res://scripts/Knobs/button.gd" id="1_2wxwk"]
+[ext_resource type="Texture2D" uid="uid://o20ij7ts568r" path="res://assets/Interactives/Button blue.png" id="2_2wxwk"]
+[ext_resource type="Texture2D" uid="uid://bitli1bpaj7k8" path="res://assets/Interactives/Button 1 missing.png" id="2_bejyh"]
+[ext_resource type="Texture2D" uid="uid://cvwkv8itwwrm7" path="res://assets/Interactives/Button blue pressed.png" id="3_e5cij"]
+[ext_resource type="AudioStream" uid="uid://cwt8qlj18maj3" path="res://assets/sfx/dragon-studio-button-press-382713.mp3" id="4_bejyh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6rmpw"]
+radius = 78.0
+
+[node name="Button" type="Area2D" unique_id=472445866 node_paths=PackedStringArray("audioplayer") groups=["Knobs", "knobsiknobs"]]
+script = ExtResource("1_2wxwk")
+audioplayer = NodePath("AudioStreamPlayer")
+metadata/_edit_group_ = true
+
+[node name="Missing" type="Sprite2D" parent="." unique_id=792954475]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_bejyh")
+
+[node name="SpriteReleased" type="Sprite2D" parent="." unique_id=1615430471]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_2wxwk")
+
+[node name="SpritePressed" type="Sprite2D" parent="." unique_id=544318507]
+visible = false
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_e5cij")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=693218538]
+shape = SubResource("CircleShape2D_6rmpw")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=819049565]
+stream = ExtResource("4_bejyh")
+bus = &"Sfx"
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://br5g5pvwme5jn"]
+
+[ext_resource type="Script" uid="uid://dk8r212swt1c0" path="res://scripts/gameplay/enemies/fidgit.gd" id="1_308sx"]
+[ext_resource type="SpriteFrames" uid="uid://bj0ehc38s8nk" path="res://assets/creatures/fidgit/Emo/Emo.tres" id="2_w5urh"]
+[ext_resource type="SpriteFrames" uid="uid://hlf7rvl8kypy" path="res://assets/creatures/fidgit/Demon/Demon.tres" id="3_mqo8m"]
+[ext_resource type="SpriteFrames" uid="uid://bjckrhb5qlg0c" path="res://assets/creatures/fidgit/Diamond/Diamond.tres" id="4_axucw"]
+[ext_resource type="Texture2D" uid="uid://n80rdfx73dif" path="res://assets/creatures/fidgit/Demon/IMG_3665.png" id="5_axucw"]
+[ext_resource type="AudioStream" uid="uid://bpy76rufpkfv0" path="res://assets/sfx/dragon-studio-ape-chittering-487652.mp3" id="8_gdqdo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_idvi7"]
+size = Vector2(191, 1106.75)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0lxax"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_axucw")
+}],
+"loop": 1,
+"name": &"twist",
+"speed": 4.0
+}]
+
+[node name="Fidgit" type="Node2D" unique_id=1320908436 node_paths=PackedStringArray("click_sfx", "area_2d") groups=["creatures"]]
+script = ExtResource("1_308sx")
+click_sfx = NodePath("AudioStreamPlayer")
+variants = Array[SpriteFrames]([ExtResource("2_w5urh"), ExtResource("3_mqo8m"), ExtResource("4_axucw")])
+area_2d = NodePath("Paw")
+
+[node name="Paw" type="Area2D" parent="." unique_id=2095809680]
+z_index = 10
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Paw" unique_id=1880785293]
+position = Vector2(-4.4999924, 494.625)
+shape = SubResource("RectangleShape2D_idvi7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Paw" unique_id=519278075]
+position = Vector2(-8, 485.545)
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_0lxax")
+animation = &"twist"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=919401760]
+stream = ExtResource("8_gdqdo")
+volume_db = -15.0
+bus = &"Sfx"

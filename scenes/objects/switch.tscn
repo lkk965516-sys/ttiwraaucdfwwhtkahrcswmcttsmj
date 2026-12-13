@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://dkeatdkogvjg1"]
+
+[ext_resource type="Script" uid="uid://c608a82dhfv72" path="res://scripts/Knobs/switch.gd" id="1_a1pya"]
+[ext_resource type="Texture2D" uid="uid://crif60q4fvyo3" path="res://assets/Interactives/Switch blue off.png" id="2_a1pya"]
+[ext_resource type="Texture2D" uid="uid://ee8jbbiae440" path="res://assets/Interactives/Switch 1 off missing_.png" id="2_n6htd"]
+[ext_resource type="Texture2D" uid="uid://cn2sqapvtyd2n" path="res://assets/Interactives/Switch blue on.png" id="3_bxjfm"]
+[ext_resource type="AudioStream" uid="uid://dftljihktw8qj" path="res://assets/sfx/dragon-studio-light-switch-382712.mp3" id="4_n6htd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bxjfm"]
+size = Vector2(86, 185)
+
+[node name="Switch" type="Area2D" unique_id=545947933 node_paths=PackedStringArray("audioplayer") groups=["Knobs", "knobsiknobs"]]
+script = ExtResource("1_a1pya")
+audioplayer = NodePath("AudioStreamPlayer")
+metadata/_edit_group_ = true
+
+[node name="Missing" type="Sprite2D" parent="." unique_id=631279583]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_n6htd")
+
+[node name="OffSprite" type="Sprite2D" parent="." unique_id=766941050]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_a1pya")
+
+[node name="OnSprite" type="Sprite2D" parent="." unique_id=1160404122]
+visible = false
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_bxjfm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=976519005]
+position = Vector2(-1, -0.5)
+shape = SubResource("RectangleShape2D_bxjfm")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=748426819]
+stream = ExtResource("4_n6htd")
+bus = &"Sfx"
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

@@ -1,0 +1,289 @@
+[gd_scene format=3 uid="uid://dgi07ip1jqd2c"]
+
+[ext_resource type="Script" uid="uid://d0pqnhql1on0m" path="res://scripts/ui/paused_menu.gd" id="1_asoa0"]
+[ext_resource type="PackedScene" uid="uid://h7df17go5yak" path="res://scenes/ui/settings_menu.tscn" id="2_ib8km"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6rmpw"]
+bg_color = Color(0, 0, 0, 0.4509804)
+shadow_color = Color(0, 0, 0, 0.7764706)
+
+[node name="PausedMenu" type="Control" unique_id=896053639]
+z_index = 100
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_asoa0")
+
+[node name="MainMenu" type="Control" parent="." unique_id=1498750039]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Tint" type="PanelContainer" parent="MainMenu" unique_id=1118107387]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6rmpw")
+
+[node name="MarginContainer" type="MarginContainer" parent="MainMenu" unique_id=695456214]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -447.0
+offset_right = 447.0
+offset_bottom = 275.0
+grow_horizontal = 2
+theme_override_constants/margin_top = 100
+
+[node name="Title" type="Label" parent="MainMenu/MarginContainer" unique_id=1262883073]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.23137255)
+theme_override_constants/shadow_offset_x = 10
+theme_override_constants/shadow_offset_y = 10
+theme_override_font_sizes/font_size = 128
+text = "GAME PAUSED"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainMenu" unique_id=2028779465]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -198.0
+offset_right = 128.0
+offset_bottom = 198.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Resume" type="Button" parent="MainMenu/VBoxContainer" unique_id=131202151]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0.6156863, 0.35686275, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 64
+text = "Resume"
+flat = true
+
+[node name="Settings" type="Button" parent="MainMenu/VBoxContainer" unique_id=1748921677]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0.61629087, 0.35520604, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 64
+text = "Settings"
+flat = true
+
+[node name="Credits" type="Button" parent="MainMenu/VBoxContainer" unique_id=2066387489]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0.61629087, 0.35520604, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 64
+text = "Credits"
+flat = true
+
+[node name="Menu" type="Button" parent="MainMenu/VBoxContainer" unique_id=1589026475]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0.61629087, 0.35520604, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 64
+text = "Menu"
+flat = true
+
+[node name="SettingsMenu" parent="." unique_id=694049214 instance=ExtResource("2_ib8km")]
+layout_mode = 1
+
+[node name="Credits" type="Control" parent="." unique_id=1091203672]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Tint" type="PanelContainer" parent="Credits" unique_id=2107439294]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6rmpw")
+
+[node name="MarginContainer" type="MarginContainer" parent="Credits" unique_id=1572854896]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -447.0
+offset_right = 447.0
+offset_bottom = 275.0
+grow_horizontal = 2
+theme_override_constants/margin_top = 100
+
+[node name="Title" type="Label" parent="Credits/MarginContainer" unique_id=760038618]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.23137255)
+theme_override_constants/shadow_offset_x = 10
+theme_override_constants/shadow_offset_y = 10
+theme_override_font_sizes/font_size = 128
+text = "CREDITS"
+
+[node name="MarginContainer2" type="MarginContainer" parent="Credits" unique_id=677100349]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_bottom = 100
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Credits/MarginContainer2" unique_id=2044511637]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Name1" type="Label" parent="Credits/MarginContainer2/VBoxContainer" unique_id=1848410128]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6156863, 0.35686275, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 40
+text = "Main Lead"
+horizontal_alignment = 1
+
+[node name="Name7" type="Label" parent="Credits/MarginContainer2/VBoxContainer" unique_id=1863276129]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 32
+text = "Orange"
+horizontal_alignment = 1
+
+[node name="Name2" type="Label" parent="Credits/MarginContainer2/VBoxContainer" unique_id=106458757]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6156863, 0.35686275, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 40
+text = "Programming Lead"
+horizontal_alignment = 1
+
+[node name="Name8" type="Label" parent="Credits/MarginContainer2/VBoxContainer" unique_id=925819760]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 32
+text = "Iggy"
+horizontal_alignment = 1
+
+[node name="Name3" type="Label" parent="Credits/MarginContainer2/VBoxContainer" unique_id=1483367615]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6156863, 0.35686275, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 40
+text = "Programmers"
+horizontal_alignment = 1
+
+[node name="Name9" type="Label" parent="Credits/MarginContainer2/VBoxContainer" unique_id=1574994703]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 32
+text = "2nize, gumgasz7, Strikepast"
+horizontal_alignment = 1
+
+[node name="Name4" type="Label" parent="Credits/MarginContainer2/VBoxContainer" unique_id=470741784]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6156863, 0.35686275, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 40
+text = "Artist Lead"
+horizontal_alignment = 1
+
+[node name="Name10" type="Label" parent="Credits/MarginContainer2/VBoxContainer" unique_id=1534805681]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 32
+text = "Riley"
+horizontal_alignment = 1
+
+[node name="Name5" type="Label" parent="Credits/MarginContainer2/VBoxContainer" unique_id=1754855508]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6156863, 0.35686275, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 40
+text = "Artists"
+horizontal_alignment = 1
+
+[node name="Name11" type="Label" parent="Credits/MarginContainer2/VBoxContainer" unique_id=1946438047]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 32
+text = "Vin, James, Strikepast"
+horizontal_alignment = 1
+
+[node name="Name6" type="Label" parent="Credits/MarginContainer2/VBoxContainer" unique_id=770134246]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6156863, 0.35686275, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 40
+text = "Musik"
+horizontal_alignment = 1
+
+[node name="Name12" type="Label" parent="Credits/MarginContainer2/VBoxContainer" unique_id=1645316167]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 32
+text = "Pheonix, Vin"
+horizontal_alignment = 1
+
+[node name="BackButton" type="Button" parent="Credits/MarginContainer2/VBoxContainer" unique_id=568357530]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0.6156863, 0.35686275, 1, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/font_size = 48
+text = "Back"
+flat = true
+
+[connection signal="pressed" from="MainMenu/VBoxContainer/Resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="MainMenu/VBoxContainer/Settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="MainMenu/VBoxContainer/Credits" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="MainMenu/VBoxContainer/Menu" to="." method="_on_menu_pressed"]
+[connection signal="pressed" from="SettingsMenu/PanelContainer/MarginContainer/VBoxContainer/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="Credits/MarginContainer2/VBoxContainer/BackButton" to="." method="_on_back_button_credits_pressed"]
+
+[editable path="SettingsMenu"]

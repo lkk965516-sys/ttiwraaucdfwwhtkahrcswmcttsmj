@@ -1,0 +1,6 @@
+[gd_resource type="Theme" format=3 uid="uid://bgsswvqoh0xnm"]
+
+[ext_resource type="FontFile" uid="uid://b0g7bisw4l0vn" path="res://fonts/Pixelta.ttf" id="1_5n146"]
+
+[resource]
+default_font = ExtResource("1_5n146")

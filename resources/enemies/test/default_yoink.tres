@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="YoinkData" format=3 uid="uid://1wgaxn8161iv"]
+
+[ext_resource type="Script" uid="uid://ci1lufsy21dja" path="res://resources/enemies/yoink_data.gd" id="1_f2vb3"]
+[ext_resource type="PackedScene" uid="uid://ddca1my6fqyto" path="res://scenes/characters/yoink.tscn" id="1_mtd0q"]
+
+[resource]
+script = ExtResource("1_f2vb3")
+walk_speed = 800.0
+flee_speed = 1050.0
+edge_overshoot = 150.0
+grab_time = 1.0
+scene = ExtResource("1_mtd0q")
+clicks_for_stop = 5
+clicks_for_kill = 5
+activity_level = 4
+spawn_activity = 5.0
+min_spawn_time = 30.0
+metadata/_custom_type_script = "uid://ci1lufsy21dja"
